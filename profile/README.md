@@ -53,4 +53,4 @@ Have a project idea, found an issue, or want to follow our releases?
 * **GitHub Issues:** Report bugs or request features directly in the relevant project repository.
 * **Inquiries:** *(Add a contact email or Discord handle if applicable)*
 
-<div align="center"> <sub>© Moraband Studios — Obsidian Charcoal, Crimson & Clean Code.</sub> </div>
+<div align="center"> <sub>© Moraband Studios</sub> </div>

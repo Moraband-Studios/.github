@@ -34,8 +34,8 @@
 > *Guarding your server from the core out.*
 
 * Built for dependable server protection and clean integration.
-* **Supported Versions:** *(Add your supported server versions here, e.g., Paper/Spigot 1.20+)*
-* **Status:** *(e.g., Active Development / Beta / v1.0.0)*
+* **Supported Versions:** *Paper 26.3 (1.8.x - 26.3)*
+* **Status:** *Active Development*
 
 ---
 
